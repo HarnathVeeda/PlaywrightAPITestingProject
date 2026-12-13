@@ -22,7 +22,7 @@ test.describe('Restful-Booker API Lifecycle', () => {
     expect(response.status()).toBe(201); //
   }); 
 
-   test('CRUD flow: Create, Read, Patch, and Delete booking', async ({ request }) => {
+   test('CRUD flow: Create, Read, Patch, and Delete booking @smoke', async ({ request }) => {
     // Create Booking
     const createRes = await request.post('/booking', {
       data: {
